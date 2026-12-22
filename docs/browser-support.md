@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Roadmap](../ROADMAP.md)
 
-The table lists the first browser versions with unprefixed support for each feature, based on [MDN Browser Compatibility Data](https://www.npmjs.com/package/@mdn/browser-compat-data/v/8.1.14). Gallery testing is tracked separately below.
+The table lists the first browser versions with unprefixed support for each feature, based on [MDN Browser Compatibility Data](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14). Gallery testing is tracked separately below.
 
 | Browser feature | Chrome | Firefox | Safari | iOS Safari | Chrome for Android |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ The table lists the first browser versions with unprefixed support for each feat
 | [Pointer capture](https://developer.mozilla.org/en-US/docs/Web/API/Element/setPointerCapture) | 55 | 59 | 13 | 13 | 55 |
 | [Inert elements](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/inert) | 102 | 112 | 15.5 | 15.5 | 102 |
 | [Resize observer](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver) | 64 | 69 | 13.1 | 13.4 | 64 |
-| [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | 74 | 63 | 10.1 | 10.3 | 74 |
+| [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion) | 74 | 63 | 10.1 | 10.3 | 74 |
 | [Element fullscreen](https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen) | 71 | 64 | 16.4 | 16.4 (partial) | 71 |
 
 ## What changes across browsers
@@ -22,4 +22,4 @@ The table lists the first browser versions with unprefixed support for each feat
 
 ## Gallery testing
 
-**In development.** Pixeleaf has been tested in Chromium, Firefox and WebKit. The table describes browser features individually. It does not establish a minimum supported browser version for the complete viewer. [Physical phone testing and manual screen reader review](../ROADMAP.md#planned) remain open.
+**In development.** Pixeleaf has been tested in Chromium, Firefox and WebKit. The table describes browser features individually. It does not establish a minimum supported browser version for the complete viewer. Manual testing on one Android phone covered the full preview. [Minor fixes and a manual screen reader review](../ROADMAP.md#planned) are still pending.

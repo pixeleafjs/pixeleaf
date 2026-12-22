@@ -2,13 +2,21 @@
 
 [Project overview](README.md) · [Completed](#completed) · [Next](#next) · [Planned](#planned) · [Future considerations](#future-considerations)
 
-Pixeleaf is an independent TypeScript gallery inspired by [PhotoSwipe 5.4.4](https://github.com/dimsemenov/PhotoSwipe/tree/v5.4.4) and the [public v6 architecture discussion](https://github.com/dimsemenov/PhotoSwipe/discussions/2170). Checked items describe work verified in the development workspace. The public website and package releases are still planned.
+**In development** · [Developer Preview 01](https://pixeleafjs.lemonadeframework.cz/) is live. The `@pixeleafjs` packages are not yet available on npm.
 
 ## Completed
 
+### Website and documentation
+
+- [x] Launch the [Pixeleaf website](https://pixeleafjs.lemonadeframework.cz/) and [Getting started](https://pixeleafjs.lemonadeframework.cz/getting-started) guides.
+- [x] Publish [interactive examples](https://pixeleafjs.lemonadeframework.cz/examples) with code you can copy.
+- [x] Generate a searchable [API reference](https://pixeleafjs.lemonadeframework.cz/api) for all ten packages.
+- [x] Add a [configurator](https://pixeleafjs.lemonadeframework.cz/configurator) with inline and lightbox previews, generated code and shareable settings.
+- [x] Publish a [PhotoSwipe 5 migration guide](https://pixeleafjs.lemonadeframework.cz/getting-started/migrating-from-photoswipe-5).
+
 ### Milestone 1 — Core architecture
 
-- [x] Strict TypeScript and modular ES packages with a generated API reference.
+- [x] Strict TypeScript and modular ES packages.
 - [x] Framework-independent core with zero runtime dependencies.
 - [x] Typed events, observable state and plugin lifecycle management.
 - [x] Independent ZoomView, PageView and GalleryDialog components.
@@ -33,7 +41,7 @@ Pixeleaf is an independent TypeScript gallery inspired by [PhotoSwipe 5.4.4](htt
 
 ### Milestone 3 — Accessibility and usability
 
-**In development.** The goal is [WCAG 2.2 Level AA](https://www.w3.org/TR/WCAG22/) for the built-in interface. The local accessibility guide covers initial integration. Manual verification remains open.
+**In development.** The goal is [WCAG 2.2 Level AA](https://www.w3.org/TR/WCAG22/) for the built-in interface. The [accessibility guide](https://pixeleafjs.lemonadeframework.cz/getting-started/accessibility) covers initial integration. Manual verification remains open.
 
 - [x] Provide visible keyboard focus, arrow-key slide navigation and Escape handling that dismisses secondary panels before the dialog.
 - [x] Restore focus to the original opener when closing the viewer after changing slides.
@@ -82,12 +90,8 @@ Pixeleaf is an independent TypeScript gallery inspired by [PhotoSwipe 5.4.4](htt
 
 ### Milestone 7 — Integrations and developer experience
 
-- [ ] Build a dedicated project website and documentation application.
 - [x] Support declarative HTML galleries with direct image links as a fallback.
-- [x] Provide Getting Started, 31 example pages and copyable source files.
-- [x] Generate searchable API pages for ten packages and distinguish available, experimental and reserved configuration options.
-- [x] Provide an interactive configurator with inline and lightbox previews, generated code and shareable settings. Programmatic integrations have separate examples.
-- [x] Explain how to replace a PhotoSwipe integration in Migrating from PhotoSwipe 5.
+- [x] Distinguish available, experimental and reserved options and provide code for programmatic integrations.
 - [ ] Document single-page applications, Web Components and Shadow DOM integration.
 - [ ] Publish plugin development guidance and stabilize the public API.
 
@@ -96,6 +100,7 @@ Pixeleaf is an independent TypeScript gallery inspired by [PhotoSwipe 5.4.4](htt
 - [x] Run Playwright in Chromium, Firefox and WebKit across desktop and mobile layouts, with automated accessibility checks on selected pages and states.
 - [x] Check repeated dialog opening and closing for leftover dialogs, scroll locks and errors.
 - [ ] Verify touch interaction on a physical phone and complete a manual screen reader review.
+  - [x] Manually test Developer Preview 01 on an Android phone. A few minor issues remain.
 - [ ] Set bundle size budgets and publish reproducible performance measurements.
 - [ ] Track memory retention across repeated gallery sessions and expand regression coverage.
 - [ ] Review security and privacy for custom content, media and sharing.
