@@ -1,0 +1,19 @@
+{
+  "name": "@pixeleafjs/page-view",
+  "version": "0.1.0",
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./style.css": "./src/style.css"
+  },
+  "files": ["dist", "src/style.css"],
+  "scripts": { "build": "tsup src/index.ts --format esm --dts --clean --minify" },
+  "dependencies": { "@pixeleafjs/core": "workspace:*" },
+  "author": "Honza Mudrak",
+  "homepage": "https://pixeleafjs.lemonadeframework.cz/",
+  "repository": "github:pixeleafjs/pixeleaf",
+  "bugs": "https://github.com/pixeleafjs/pixeleaf/issues",
+  "publishConfig": { "access": "public" },
+  "license": "MIT"
+}

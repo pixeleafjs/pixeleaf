@@ -1,1 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+artifacts/
+test-results/
+playwright-report/
+*.tsbuildinfo
 .idea/
+.cache/
+.env*
+*.log

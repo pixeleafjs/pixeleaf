@@ -1,0 +1,404 @@
+{
+  "autoplay": {
+    "name": "@pixeleafjs/autoplay",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/page-view": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "Autoplay",
+      "AutoplayEndAction",
+      "AutoplayEvents",
+      "AutoplayOptions",
+      "AutoplayRuntimeOptions",
+      "AutoplayState",
+      "AutoplayUI",
+      "AutoplayUIOptions"
+    ],
+    "declarations": "54665dc0fdcd371cd393c85fa664b2299d877553149a29d61cc2b9d9007531da"
+  },
+  "core": {
+    "name": "@pixeleafjs/core",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    },
+    "dependencies": {},
+    "peers": {},
+    "names": [
+      "AbortableResolver",
+      "AnimationCoordinator",
+      "CancellableAction",
+      "Capabilities",
+      "Content",
+      "Disposer",
+      "Filter",
+      "FilterRegistry",
+      "GenerationGuard",
+      "HtmlContent",
+      "HtmlContentOptions",
+      "ImageContent",
+      "ImageContentOptions",
+      "ImageData",
+      "ItemResolver",
+      "LruCache",
+      "LruCacheOptions",
+      "MountContext",
+      "PLUGIN_API_VERSION",
+      "Plugin",
+      "PluginContext",
+      "PluginHost",
+      "Point",
+      "PointSpringOptions",
+      "ResolveContext",
+      "ResourceScope",
+      "Size",
+      "SlideEventSource",
+      "SlideEvents",
+      "SlideId",
+      "SlideState",
+      "SlideStateStore",
+      "SpringOptions",
+      "Store",
+      "Subscriber",
+      "TypedEventEmitter",
+      "VideoContent",
+      "VideoContentOptions",
+      "VideoData",
+      "View",
+      "ViewportStore",
+      "ZoomControls",
+      "ZoomSnapshot",
+      "ZoomSource",
+      "createCancellableAction",
+      "detectCapabilities",
+      "hasZoomControls",
+      "hasZoomState",
+      "isInteractiveTarget",
+      "slideData",
+      "throwIfAborted"
+    ],
+    "declarations": "716d4baa084b7ef8a4c1386dfccf24dd4c8ec98b575980043ca64c72fd5503ce"
+  },
+  "dialog": {
+    "name": "@pixeleafjs/dialog",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "DialogEvents",
+      "DialogOptions",
+      "GalleryDialog",
+      "OpenDialogOptions",
+      "TransitionImage"
+    ],
+    "declarations": "13f82d640eaab507783fbb248280b83d9d4d7f4a2af52855ffe0ae1e2db6f5ee"
+  },
+  "gestures": {
+    "name": "@pixeleafjs/gestures",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "GestureController",
+      "GestureControllerOptions",
+      "GestureEvents",
+      "PanBounds",
+      "ZoomLevels",
+      "calculatePanBounds",
+      "calculateZoomLevels",
+      "clamp",
+      "distance",
+      "midpoint",
+      "project",
+      "rubberBand",
+      "zoomPointPan"
+    ],
+    "declarations": "2516f2e617006cd6dd75e416d1b137edd87db0d1fc0e549ee6abd591a303021b"
+  },
+  "history": {
+    "name": "@pixeleafjs/history",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/page-view": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "HistoryPlugin",
+      "HistoryPluginOptions"
+    ],
+    "declarations": "96dea27ccf89d049d80c5ab406c5481bd4132bba5dc0015d76318c3bc823cf83"
+  },
+  "page-view": {
+    "name": "@pixeleafjs/page-view",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "CustomTransitionContext",
+      "PageDirection",
+      "PageSlide",
+      "PageTransition",
+      "PageView",
+      "PageViewDiagnostics",
+      "PageViewEvents",
+      "PageViewOptions",
+      "SlideRenderContext",
+      "SlideRenderable",
+      "SlideRenderer"
+    ],
+    "declarations": "6dab503a509739d9fd51ff1eb976cc37164c098ea2734166f32fbdd45107a017"
+  },
+  "plugins": {
+    "name": "@pixeleafjs/plugins",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/page-view": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "DeepZoomContent",
+      "ThumbnailPlugin",
+      "ThumbnailPluginOptions",
+      "TileSource"
+    ],
+    "declarations": "ef61c5b531736963caa50649bd8102f0893062a9699e0f379fae899f38a72088"
+  },
+  "preset-classic": {
+    "name": "@pixeleafjs/preset-classic",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/dialog": "workspace:*",
+      "@pixeleafjs/page-view": "workspace:*",
+      "@pixeleafjs/ui": "workspace:*",
+      "@pixeleafjs/zoom-view": "workspace:*",
+      "@pixeleafjs/preset-core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "ClassicItemData",
+      "ClassicOptions",
+      "ClassicUI",
+      "ClassicUIOptions",
+      "LightboxOptions",
+      "Pixeleaf",
+      "PixeleafLightbox",
+      "ToolbarAction",
+      "default",
+      "enhanceGalleries"
+    ],
+    "declarations": "6b1607dee9f06af79aaa378d1250fbcb687bfb71d15fdba65630b5649fc87df4"
+  },
+  "preset-core": {
+    "name": "@pixeleafjs/preset-core",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css",
+      "./reader.css": "./src/reader.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/page-view": "workspace:*",
+      "@pixeleafjs/zoom-view": "workspace:*",
+      "@pixeleafjs/dialog": "workspace:*",
+      "@pixeleafjs/ui": "workspace:*",
+      "@pixeleafjs/autoplay": "workspace:*",
+      "@pixeleafjs/plugins": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "PresetGallery",
+      "PresetLayout",
+      "PresetPhoto",
+      "PresetSession",
+      "PresetSettings",
+      "ReaderSettings",
+      "composeReader",
+      "createPreset",
+      "isPhotoLink",
+      "isPlainClick",
+      "readPhotoLink"
+    ],
+    "declarations": "4d81555db89ea504239f9615b03b40f25a506eb6f58a85828105a4d26e25611b"
+  },
+  "preset-editorial": {
+    "name": "@pixeleafjs/preset-editorial",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/preset-core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "EditorialOptions",
+      "createEditorialGallery"
+    ],
+    "declarations": "79af5643c1cbe1a4fd5dc80c24690f71a0537a3b8aaca0b32891186699e37bda"
+  },
+  "preset-minimal": {
+    "name": "@pixeleafjs/preset-minimal",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/preset-core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "MinimalOptions",
+      "createMinimalGallery"
+    ],
+    "declarations": "8dda45956ef8193ef478a5158fed75f8596cf99d547ea01644ed0dbfad445d39"
+  },
+  "preset-news": {
+    "name": "@pixeleafjs/preset-news",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/ui": "workspace:*",
+      "@pixeleafjs/history": "workspace:*",
+      "@pixeleafjs/preset-core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "NewsOptions",
+      "createNewsGallery"
+    ],
+    "declarations": "aee3b06b301db3f3214d581d7793dfdd939d794b81f593d175449523c21340ba"
+  },
+  "preset-product": {
+    "name": "@pixeleafjs/preset-product",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/preset-core": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "ProductOptions",
+      "createProductGallery"
+    ],
+    "declarations": "295c077b1ed13706ff724661176482bbaf0a52085a613de1b4571121a31451e9"
+  },
+  "ui": {
+    "name": "@pixeleafjs/ui",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/page-view": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "ActionPanel",
+      "IconName",
+      "InformationPanel",
+      "SlideDetails",
+      "createIcon",
+      "shareLink"
+    ],
+    "declarations": "557ccadfb878a3acb23a9de21f3eb31a08aaf528bc41028d3a445952a20991c9"
+  },
+  "zoom-view": {
+    "name": "@pixeleafjs/zoom-view",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./style.css": "./src/style.css"
+    },
+    "dependencies": {
+      "@pixeleafjs/core": "workspace:*",
+      "@pixeleafjs/gestures": "workspace:*"
+    },
+    "peers": {},
+    "names": [
+      "Rotation",
+      "ZoomState",
+      "ZoomView",
+      "ZoomViewEvents",
+      "ZoomViewOptions"
+    ],
+    "declarations": "cdef3e6a1d63b89be67b033338290536fe455d74cc20f7b50cf719e34b865b05"
+  }
+}

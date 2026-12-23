@@ -1,0 +1,6 @@
+packages:
+  - packages/*
+  - tests/types
+
+onlyBuiltDependencies:
+  - esbuild

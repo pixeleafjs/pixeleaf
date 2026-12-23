@@ -1,0 +1,175 @@
+.example .inline-view {
+  position: relative;
+  inline-size: 100%;
+  block-size: clamp(260px, 40vw, 620px);
+  background: #08090a;
+  color: white;
+  overflow: clip;
+  border-radius: 2px;
+}
+.example .previews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(126px, 30%), 1fr));
+  gap: 4px;
+  margin-block-end: 12px;
+}
+.example .previews :is(a, button),
+.example .filmstrip button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 2px;
+  min-inline-size: 0;
+  min-block-size: 44px;
+  padding: 0;
+  border: none;
+  aspect-ratio: 1.1;
+  background: #202529;
+  color: white;
+  cursor: pointer;
+}
+.example .previews img,
+.example .filmstrip img {
+  position: absolute;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.example .previews span {
+  position: relative;
+  padding: 6px 10px;
+  background: #111b;
+  border-radius: 5px;
+  font: 500 14px/1.3 system-ui;
+}
+.example .previews a:hover img {
+  filter: brightness(0.85);
+}
+.example .filmstrip,
+.gallery-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.example .filmstrip button {
+  inline-size: clamp(46px, 10vw, 82px);
+  aspect-ratio: 1.2;
+}
+.example .filmstrip button[aria-current="true"] {
+  outline: 2px solid currentcolor;
+  outline-offset: 2px;
+  color: #262b2c;
+}
+.gallery-actions button,
+.example > button {
+  font: 500 0.875rem system-ui;
+  min-block-size: 44px;
+  border: 1px solid #737b79;
+  background: #fff;
+  color: #212626;
+  cursor: pointer;
+  border-radius: 24px;
+  padding: 0 16px;
+}
+.example > button {
+  margin-block-start: 14px;
+}
+.pl-dialog__viewport > .gallery-actions,
+.inline-view > .gallery-actions.custom {
+  position: absolute;
+  inset-block-start: max(66px, env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 24;
+  inline-size: max-content;
+  max-inline-size: calc(100% - 32px);
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: 28px;
+  background: #090c0ee8;
+  color: white;
+  font: 0.875rem system-ui;
+}
+.pl-dialog__viewport > .gallery-actions button,
+.inline-view > .gallery-actions.custom button {
+  background: transparent;
+  color: inherit;
+  padding: 0 10px;
+}
+.pl-dialog__viewport > .gallery-actions.custom,
+.inline-view > .gallery-actions.custom {
+  inset-block-start: auto;
+  inset-block-end: max(16px, env(safe-area-inset-bottom));
+}
+.field-note {
+  display: grid;
+  place-content: center;
+  block-size: 100%;
+  gap: 12px;
+  font: 20px system-ui;
+}
+.field-note textarea {
+  inline-size: min(60vw, 340px);
+  block-size: 94px;
+  font: 16px system-ui;
+}
+.example .inline-view.pl-page-view--vertical {
+  touch-action: pan-y;
+}
+.example .motion-study {
+  margin: 20px 0;
+  overflow: hidden;
+  padding: 18px 0;
+  background: #eee;
+}
+.example .motion-study img {
+  display: block;
+  inline-size: 104px;
+  block-size: auto;
+  cursor: grab;
+}
+.example > output {
+  padding: 10px;
+}
+.pl-dialog .jump-first {
+  position: absolute;
+  z-index: 25;
+  inset-block-start: 76px;
+  inset-inline-start: 20px;
+  min-block-size: 44px;
+  border: 0;
+  border-radius: 22px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+.example .pl-html__viewport {
+  border-radius: 8px;
+}
+.gallery-actions button:disabled {
+  color: #656b6a;
+  border-style: dashed;
+  cursor: default;
+}
+.example .pl-autoplay {
+  --pl-autoplay-accent: #1e565a;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .example .pl-autoplay__circle-value {
+    transition: none;
+  }
+}
+
+@media (width <= 48rem) {
+  .example .previews :is(a, button) {
+    aspect-ratio: 1.26;
+  }
+  .example .previews {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

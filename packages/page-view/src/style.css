@@ -1,0 +1,33 @@
+.pl-page-view {
+  position: relative;
+  /* Keep focus and scroll anchoring from moving the viewport independently of the track. */
+  overflow: clip;
+  contain: layout paint size;
+  touch-action: pan-y;
+  --pl-track-offset: 0px;
+}
+.pl-page-view--vertical {
+  touch-action: pan-x;
+}
+.pl-page-view__slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  transform: translate3d(calc(var(--pl-offset, 0) * 100% + var(--pl-track-offset)), 0, 0);
+  transform-origin: center;
+  will-change: transform;
+}
+.pl-page-view--vertical > .pl-page-view__slide {
+  transform: translate3d(0, calc(var(--pl-offset, 0) * 100% + var(--pl-track-offset)), 0);
+}
+.pl-page-view__status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: inherit;
+}

@@ -1,0 +1,46 @@
+.pl-dialog {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--pl-dialog-bg, #050607);
+  color: white;
+  overflow: hidden;
+}
+.pl-dialog::backdrop {
+  background: transparent;
+}
+.pl-dialog[open] {
+  display: block;
+}
+.pl-dialog__viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.pl-dialog__viewport:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--pl-dialog-bg, #050607);
+}
+body.pl-scroll-locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.pl-dialog__viewport > .pl-page-view {
+  width: 100%;
+  height: 100%;
+}
+.pl-dialog__transition {
+  position: absolute;
+  max-width: none;
+  max-height: none;
+  pointer-events: none;
+  z-index: 30;
+}

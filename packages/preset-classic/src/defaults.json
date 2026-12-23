@@ -1,0 +1,13 @@
+{
+  "loop": true,
+  "initialIndex": 0,
+  "information": true,
+  "fullscreen": true,
+  "labels": {
+    "next": "Next slide",
+    "previous": "Previous slide",
+    "fullscreen": "Toggle fullscreen",
+    "close": "Close gallery",
+    "zoom": "Toggle zoom"
+  }
+}

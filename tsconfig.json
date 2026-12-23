@@ -1,0 +1,57 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@pixeleafjs/core": [
+        "packages/core/src/index.ts"
+      ],
+      "@pixeleafjs/gestures": [
+        "packages/gestures/src/index.ts"
+      ],
+      "@pixeleafjs/zoom-view": [
+        "packages/zoom-view/src/index.ts"
+      ],
+      "@pixeleafjs/page-view": [
+        "packages/page-view/src/index.ts"
+      ],
+      "@pixeleafjs/dialog": [
+        "packages/dialog/src/index.ts"
+      ],
+      "@pixeleafjs/ui": [
+        "packages/ui/src/index.ts"
+      ],
+      "@pixeleafjs/history": [
+        "packages/history/src/index.ts"
+      ],
+      "@pixeleafjs/autoplay": [
+        "packages/autoplay/src/index.ts"
+      ],
+      "@pixeleafjs/plugins": [
+        "packages/plugins/src/index.ts"
+      ],
+      "@pixeleafjs/preset-classic": [
+        "packages/preset-classic/src/index.ts"
+      ],
+      "@pixeleafjs/preset-minimal": [
+        "packages/preset-minimal/src/index.ts"
+      ],
+      "@pixeleafjs/preset-editorial": [
+        "packages/preset-editorial/src/index.ts"
+      ],
+      "@pixeleafjs/preset-product": [
+        "packages/preset-product/src/index.ts"
+      ],
+      "@pixeleafjs/preset-news": [
+        "packages/preset-news/src/index.ts"
+      ],
+      "@pixeleafjs/preset-core": [
+        "packages/preset-core/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "packages/*/src/**/*.ts"
+  ]
+}

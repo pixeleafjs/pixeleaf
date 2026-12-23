@@ -1,0 +1,22 @@
+{
+  "name": "@pixeleafjs/distribution-tests",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@pixeleafjs/autoplay": "workspace:*",
+    "@pixeleafjs/preset-classic": "workspace:*",
+    "@pixeleafjs/core": "workspace:*",
+    "@pixeleafjs/dialog": "workspace:*",
+    "@pixeleafjs/gestures": "workspace:*",
+    "@pixeleafjs/history": "workspace:*",
+    "@pixeleafjs/page-view": "workspace:*",
+    "@pixeleafjs/plugins": "workspace:*",
+    "@pixeleafjs/ui": "workspace:*",
+    "@pixeleafjs/zoom-view": "workspace:*",
+    "@pixeleafjs/preset-minimal": "workspace:*",
+    "@pixeleafjs/preset-editorial": "workspace:*",
+    "@pixeleafjs/preset-product": "workspace:*",
+    "@pixeleafjs/preset-news": "workspace:*",
+    "@pixeleafjs/preset-core": "workspace:*"
+  }
+}

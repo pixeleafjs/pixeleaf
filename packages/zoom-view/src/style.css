@@ -1,0 +1,64 @@
+.pl-zoom-view {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  contain: layout paint size;
+  touch-action: inherit;
+  user-select: none;
+}
+.pl-zoom-view__content {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  opacity: 0;
+  transform-origin: center;
+  will-change: transform;
+}
+/* The browser checks touch-action only as far as the nearest scroll container.
+   Inherit the slide policy through nested content, stopping at native controls. */
+:where(
+  .pl-zoom-view__content--paging,
+  .pl-zoom-view__content--paging
+    :not(
+      button,
+      a,
+      input,
+      select,
+      textarea,
+      video,
+      audio,
+      [contenteditable],
+      [data-pixeleaf-gesture="none"]
+    )
+) {
+  touch-action: inherit;
+}
+.pl-zoom-view__content[data-pixeleaf-image-loading="true"] {
+  inset: 0;
+  opacity: 1;
+  transform: none !important;
+}
+.pl-zoom-view__content[data-pixeleaf-image-loading="true"] > .pl-content--image-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.pl-zoom-view[data-ready="true"] > .pl-zoom-view__content {
+  opacity: 1;
+}
+.pl-zoom-view .pl-content--image {
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+.pl-zoom-view .pl-content--video {
+  display: block;
+  max-width: none;
+  max-height: none;
+}
+.pl-zoom-view .pl-content--html {
+  max-width: 100%;
+  max-height: 100%;
+  -webkit-user-select: text;
+  user-select: text;
+}

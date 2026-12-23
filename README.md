@@ -1,87 +1,115 @@
 # <picture><source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg"><img src="brand/logo-light.svg" alt="Pixeleaf" width="364" height="76"></picture>
 
-**In development** · **Developer Preview 01**
+Pixeleaf is a modular TypeScript image gallery and lightbox for the web. Start with Classic for built-in controls or compose a viewer from individual modules.
 
-[Website](https://pixeleafjs.lemonadeframework.cz/) · [Getting started](https://pixeleafjs.lemonadeframework.cz/getting-started) · [Examples](https://pixeleafjs.lemonadeframework.cz/examples) · [API Reference](https://pixeleafjs.lemonadeframework.cz/api) · [Configurator](https://pixeleafjs.lemonadeframework.cz/configurator)
+## Developer Preview 02
 
-Pixeleaf is a modular TypeScript library for image galleries and lightboxes. It supports touch gestures, keyboard navigation and virtualized rendering. Start with Classic for built-in controls or [build your own interface](https://pixeleafjs.lemonadeframework.cz/examples/headless) with individual modules.
+The TypeScript sources are available to build locally, experiment with and review. Pixeleaf is in active development and public APIs may change before the first stable release. The `@pixeleafjs` packages are not published on npm yet. [Feedback and reproducible bug reports](https://github.com/pixeleafjs/pixeleaf/issues) are welcome.
 
-The `@pixeleafjs` packages are not yet available on npm. You can try the galleries and generate integration code on the website without installing anything. The API may change before the stable release.
+## Documentation
 
-[Roadmap](ROADMAP.md) · [Browser support](docs/browser-support.md) · [Issues](https://github.com/pixeleafjs/pixeleaf/issues)
+[Documentation](https://pixeleafjs.lemonadeframework.cz/) · [Getting started](https://pixeleafjs.lemonadeframework.cz/getting-started) · [Examples](https://pixeleafjs.lemonadeframework.cz/examples) · [Official UI Presets](https://pixeleafjs.lemonadeframework.cz/examples/presets) · [API reference](https://pixeleafjs.lemonadeframework.cz/api) · [Configurator](https://pixeleafjs.lemonadeframework.cz/configurator)
 
-## Packages and API
+## Features
 
-| Package | Purpose | Key APIs |
+- Inline galleries and lightboxes with keyboard controls, pointer gestures, pinch-to-zoom and focus restoration.
+- Virtualized rendering, dynamic collections, custom transitions, vertical navigation and right-to-left layouts.
+- Images, video and interactive HTML. Enhance ordinary image links to preserve access without JavaScript.
+- Autoplay, thumbnails, captions and browser history. Each mount exposes a way to release its resources.
+
+See [browser support](docs/browser-support.md) and [accessibility guidance](https://pixeleafjs.lemonadeframework.cz/getting-started/accessibility).
+
+## Official UI Presets
+
+| Preset | Package | Use case |
 | --- | --- | --- |
-| [`@pixeleafjs/core`](https://pixeleafjs.lemonadeframework.cz/api/core) | Provides media, observable state, animation and plugin contracts. | [`Store`](https://pixeleafjs.lemonadeframework.cz/api/core/store), [`PluginHost`](https://pixeleafjs.lemonadeframework.cz/api/core/plugin-host) |
-| [`@pixeleafjs/gestures`](https://pixeleafjs.lemonadeframework.cz/api/gestures) | Turns pointer and wheel input into pan, pinch, tap and wheel events. | [`GestureController`](https://pixeleafjs.lemonadeframework.cz/api/gestures/gesture-controller) |
-| [`@pixeleafjs/page-view`](https://pixeleafjs.lemonadeframework.cz/api/page-view) | Handles navigation and renders only the slides near the current one. | [`PageView`](https://pixeleafjs.lemonadeframework.cz/api/page-view/page-view), [`goTo`](https://pixeleafjs.lemonadeframework.cz/api/page-view/page-view#goTo) |
-| [`@pixeleafjs/zoom-view`](https://pixeleafjs.lemonadeframework.cz/api/zoom-view) | Controls zoom, pan and rotation for a single item. | [`ZoomView`](https://pixeleafjs.lemonadeframework.cz/api/zoom-view/zoom-view), [`zoomTo`](https://pixeleafjs.lemonadeframework.cz/api/zoom-view/zoom-view#zoomTo) |
-| [`@pixeleafjs/dialog`](https://pixeleafjs.lemonadeframework.cz/api/dialog) | Opens a native modal, manages focus and supports fullscreen. | [`GalleryDialog`](https://pixeleafjs.lemonadeframework.cz/api/dialog/gallery-dialog), [`open`](https://pixeleafjs.lemonadeframework.cz/api/dialog/gallery-dialog#open), [`close`](https://pixeleafjs.lemonadeframework.cz/api/dialog/gallery-dialog#close) |
-| [`@pixeleafjs/ui`](https://pixeleafjs.lemonadeframework.cz/api/ui) | Adds built-in controls, menus and information panels. | [`DefaultUI`](https://pixeleafjs.lemonadeframework.cz/api/ui/default-ui), [`DefaultUIOptions`](https://pixeleafjs.lemonadeframework.cz/api/ui/default-ui-options) |
-| [`@pixeleafjs/classic`](https://pixeleafjs.lemonadeframework.cz/api/classic) | Adds a ready-to-use gallery and lightbox to existing image links. | [`Pixeleaf`](https://pixeleafjs.lemonadeframework.cz/api/classic/pixeleaf), [`PixeleafLightbox`](https://pixeleafjs.lemonadeframework.cz/api/classic/pixeleaf-lightbox) |
-| [`@pixeleafjs/autoplay`](https://pixeleafjs.lemonadeframework.cz/api/autoplay) | Controls slideshow timing, playback and progress indicators. | [`Autoplay`](https://pixeleafjs.lemonadeframework.cz/api/autoplay/autoplay), [`AutoplayOptions`](https://pixeleafjs.lemonadeframework.cz/api/autoplay/autoplay-options) |
-| [`@pixeleafjs/plugins`](https://pixeleafjs.lemonadeframework.cz/api/plugins) | Provides a thumbnail strip and experimental single-level tiled images. | [`ThumbnailPlugin`](https://pixeleafjs.lemonadeframework.cz/api/plugins/thumbnail-plugin), [`DeepZoomContent`](https://pixeleafjs.lemonadeframework.cz/api/plugins/deep-zoom-content) |
-| [`@pixeleafjs/history`](https://pixeleafjs.lemonadeframework.cz/api/history) | Keeps the URL and browser history in sync with stable slide IDs. | [`HistoryPlugin`](https://pixeleafjs.lemonadeframework.cz/api/history/history-plugin), [`HistoryPluginOptions`](https://pixeleafjs.lemonadeframework.cz/api/history/history-plugin-options) |
+| [Classic – Default](https://pixeleafjs.lemonadeframework.cz/examples/presets/classic) | `@pixeleafjs/preset-classic` | Gallery and lightbox with a configurable toolbar |
+| [Minimal](https://pixeleafjs.lemonadeframework.cz/examples/presets/minimal) | `@pixeleafjs/preset-minimal` | Photo viewer with a compact thumbnail strip |
+| [Editorial](https://pixeleafjs.lemonadeframework.cz/examples/presets/editorial) | `@pixeleafjs/preset-editorial` | Photo essay with independently scrolling text |
+| [Product](https://pixeleafjs.lemonadeframework.cz/examples/presets/product) | `@pixeleafjs/preset-product` | Product images with zoom and detail controls |
+| [News](https://pixeleafjs.lemonadeframework.cz/examples/presets/news) | `@pixeleafjs/preset-news` | Article gallery with shareable photo links |
 
-Use the [configuration index](https://pixeleafjs.lemonadeframework.cz/api/options) to look up defaults and availability. For example, set [`ClassicOptions.initialIndex`](https://pixeleafjs.lemonadeframework.cz/api/classic/classic-options#initialIndex) to choose the opening slide or adjust [`PageViewOptions.preload`](https://pixeleafjs.lemonadeframework.cz/api/page-view/page-view-options#preload) to control how many neighboring slides load ahead of time.
+Classic is the recommended starting point. Each preset can be used independently.
 
-## From HTML to a gallery
+## Quick start
 
-Start with [ordinary image links](https://pixeleafjs.lemonadeframework.cz/getting-started/html) so visitors can open the originals without JavaScript. Replace the paths and dimensions with your own. The link carries the original dimensions and the image carries the thumbnail dimensions.
+[Build the workspace](#development) first. Use a bundler with CSS imports such as Vite. In a workspace consumer, resolve the Classic package locally. For a separate project, install the local archives described below. Put an 800 × 600 image called `a.svg` beside the served page (in `public/` for a Vite project with a root index page) and load the JavaScript as a module after the markup.
 
 ```html
 <div data-pixeleaf-gallery="lightbox">
-    <a
-        href="./assets/forest-landscape.jpg"
-        data-pixeleaf-width="1800"
-        data-pixeleaf-height="1200"
-    >
-        <img
-            src="./assets/thumbs/forest-landscape.webp"
-            width="480"
-            height="320"
-            alt="Sunlight on a trail through tall trees"
-        >
-    </a>
-    <a
-        href="./assets/ridge-panorama.jpg"
-        data-pixeleaf-width="2000"
-        data-pixeleaf-height="700"
-    >
-        <img
-            src="./assets/thumbs/ridge-panorama.webp"
-            width="480"
-            height="168"
-            alt="Snow-covered peaks above a forested ridge"
-        >
-    </a>
+  <a href="./a.svg" data-pixeleaf-width="800" data-pixeleaf-height="600">Classic</a>
 </div>
 ```
 
-Import the Classic stylesheet once and call [`enhanceGalleries()`](https://pixeleafjs.lemonadeframework.cz/api/classic/enhance-galleries) after the links are in the document. Set [`data-pixeleaf-gallery`](https://pixeleafjs.lemonadeframework.cz/api/classic/html#data-pixeleaf-gallery) to `inline` to embed the viewer in the page.
-
 ```js
-import { enhanceGalleries } from "@pixeleafjs/classic";
-import "@pixeleafjs/classic/style.css";
+import { enhanceGalleries } from "@pixeleafjs/preset-classic";
+import "@pixeleafjs/preset-classic/style.css";
 
 const dispose = enhanceGalleries();
-window.addEventListener("pagehide", (event) => {
-    if (!event.persisted) dispose();
+window.addEventListener("pagehide", event => {
+  if (!event.persisted) dispose();
 });
 ```
 
-If your application [replaces the gallery markup](https://pixeleafjs.lemonadeframework.cz/getting-started/javascript), call `dispose()` before removing the old links and run `enhanceGalleries()` again after inserting the new ones.
+The link opens the original image without JavaScript. When replacing the gallery in a single-page application, call `dispose()` before removing its markup.
 
-## Testing and browser support
+## Packages
 
-Automated tests run in Chromium, Firefox and WebKit. The full preview was also tested manually on an Android phone. A few minor issues remain, and a manual screen reader review is still pending.
+The links open each package's API reference.
 
-## License and credits
+| Package | Responsibility |
+| --- | --- |
+| [`@pixeleafjs/core`](https://pixeleafjs.lemonadeframework.cz/api/core) | Content types, events, state, resource scopes and animation |
+| [`@pixeleafjs/dialog`](https://pixeleafjs.lemonadeframework.cz/api/dialog) | Modal presentation, transitions, focus and scroll restoration |
+| [`@pixeleafjs/gestures`](https://pixeleafjs.lemonadeframework.cz/api/gestures) | Pointer tracking, taps, drags and pinch gestures |
+| [`@pixeleafjs/history`](https://pixeleafjs.lemonadeframework.cz/api/history) | URL and browser history synchronization |
+| [`@pixeleafjs/page-view`](https://pixeleafjs.lemonadeframework.cz/api/page-view) | Slide navigation, virtual rendering and bounded caching |
+| [`@pixeleafjs/zoom-view`](https://pixeleafjs.lemonadeframework.cz/api/zoom-view) | Media layout, zoom and pan |
+| [`@pixeleafjs/autoplay`](https://pixeleafjs.lemonadeframework.cz/api/autoplay) | Playback timing, pause conditions and progress controls |
+| [`@pixeleafjs/plugins`](https://pixeleafjs.lemonadeframework.cz/api/plugins) | Optional gallery extensions including thumbnails |
+| [`@pixeleafjs/ui`](https://pixeleafjs.lemonadeframework.cz/api/ui) | Reusable controls and icons |
+| [`@pixeleafjs/preset-core`](https://pixeleafjs.lemonadeframework.cz/api/preset-core) | Shared gallery sessions and controls for photo presets |
+| [`@pixeleafjs/preset-classic`](https://pixeleafjs.lemonadeframework.cz/api/preset-classic) | Gallery and lightbox with a configurable toolbar |
+| [`@pixeleafjs/preset-minimal`](https://pixeleafjs.lemonadeframework.cz/api/preset-minimal) | Photo viewer with a compact thumbnail strip |
+| [`@pixeleafjs/preset-editorial`](https://pixeleafjs.lemonadeframework.cz/api/preset-editorial) | Photo essay with independently scrolling text |
+| [`@pixeleafjs/preset-product`](https://pixeleafjs.lemonadeframework.cz/api/preset-product) | Product images with zoom and detail controls |
+| [`@pixeleafjs/preset-news`](https://pixeleafjs.lemonadeframework.cz/api/preset-news) | Article gallery with shareable photo links |
 
-Created by [Honza Mudrak](https://github.com/johnnyxlemonade) and licensed under the [MIT License](LICENSE).
+## Headless API
 
-Thank you, Dmitry Semenov, for creating [PhotoSwipe](https://github.com/dimsemenov/PhotoSwipe) and inspiring Pixeleaf. Pixeleaf has its own API and no runtime dependency on PhotoSwipe. See [Migrating from PhotoSwipe 5](https://pixeleafjs.lemonadeframework.cz/getting-started/migrating-from-photoswipe-5).
+Compose Page View, Zoom View and Dialog with your own controls. Subscribe to the state you need and let the view handle gestures and positioning. See the [Headless API guide](https://pixeleafjs.lemonadeframework.cz/getting-started/headless-api).
 
-[PhotoPrism’s feedback on large galleries](https://github.com/dimsemenov/PhotoSwipe/discussions/2170#discussioncomment-15180908) and the [PhotoSwipe Autoplay plugin](https://github.com/johnnyxlemonade/photoswipe-autoplay) also informed the design.
+## Development
+
+Use Node.js 24 with Corepack and pnpm 10.27.0. Run the following in a terminal.
+
+```sh
+git clone https://github.com/pixeleafjs/pixeleaf.git
+cd pixeleaf
+corepack pnpm install --frozen-lockfile
+corepack pnpm build
+corepack pnpm typecheck
+corepack pnpm test
+corepack pnpm check
+corepack pnpm exec playwright install chromium firefox webkit
+corepack pnpm test:browser
+corepack pnpm pack:local
+```
+
+On Linux the Playwright browsers also need their system libraries. The browser suite tests the quick start and preset controls against an isolated installation. `pack:local` writes npm archives to `artifacts/`. To try the packages from a separate local project, install the archives together so workspace dependencies resolve locally. Adjust the relative path to your checkout.
+
+```sh
+npm install --offline --ignore-scripts ../pixeleaf/artifacts/*.tgz
+```
+
+## Roadmap
+
+See [current work and longer-term ideas](ROADMAP.md) and the [preview changelog](CHANGELOG.md).
+
+## Contributing
+
+Read [Contributing](CONTRIBUTING.md) and the [coding standards](CODING-STANDARDS.md). Follow the [security policy](SECURITY.md) for sensitive reports.
+
+## License
+
+[MIT](LICENSE).

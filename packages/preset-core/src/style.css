@@ -1,0 +1,54 @@
+@import "@pixeleafjs/page-view/style.css";
+@import "@pixeleafjs/zoom-view/style.css";
+@import "@pixeleafjs/dialog/style.css";
+@import "@pixeleafjs/ui/style.css";
+
+/* Each gallery and its top-layer dialog share the same control geometry. */
+.pl-preset {
+  --icon-size: var(--pl-preset-icon, 24px);
+  --target-size: 44px;
+  --control-gap: var(--pl-preset-gap, 4px);
+  --hover: color-mix(in srgb, currentColor 9%, transparent);
+  --pressed: color-mix(in srgb, currentColor 16%, transparent);
+}
+.pl-preset svg {
+  flex: none;
+  inline-size: var(--icon-size);
+  block-size: var(--icon-size);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pl-preset button {
+  min-inline-size: var(--target-size);
+  min-block-size: var(--target-size);
+  box-sizing: border-box;
+}
+.pl-photo-example button {
+  border-radius: 8px;
+}
+.pl-preset button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+@media (hover: hover) {
+  .pl-preset button:enabled:hover {
+    background-color: var(--hover);
+  }
+}
+.pl-preset button:enabled:is(:active, [aria-expanded="true"]) {
+  background-color: var(--pressed);
+}
+.pl-preset button:focus-visible {
+  outline: 2px solid var(--control-focus, currentColor);
+  outline-offset: -3px;
+}
+
+.pl-preset:dir(rtl) :is(.pl-photo-previous, .pl-photo-next) svg {
+  transform: scaleX(-1);
+}
+.pl-preset :where(*, *::before, *::after) {
+  box-sizing: border-box;
+}

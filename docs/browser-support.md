@@ -22,4 +22,4 @@ The table lists the first browser versions with unprefixed support for each feat
 
 ## Gallery testing
 
-**In development.** Pixeleaf has been tested in Chromium, Firefox and WebKit. The table describes browser features individually. It does not establish a minimum supported browser version for the complete viewer. Manual testing on one Android phone covered the full preview. [Minor fixes and a manual screen reader review](../ROADMAP.md#planned) are still pending.
+**In development.** Pixeleaf has been tested in Chromium, Firefox and WebKit. The table describes browser features individually. It does not establish a minimum supported browser version for the complete viewer. Mobile emulation does not establish support on physical phones. [Minor fixes and a manual screen reader review](../ROADMAP.md#planned) are still pending.

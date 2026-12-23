@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixeleaf browser fixtures</title>
+<style>
+*{box-sizing:border-box}body{margin:0}article.example{margin:1rem auto 24rem;max-width:980px}
+.example__surface{position:relative;width:100%;height:min(60vh,560px);min-height:320px;overflow:hidden;isolation:isolate}
+.demo-viewport,.example__surface>.pl-zoom-view{width:100%;height:100%}
+.thumbnail-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.thumbnail-grid img{width:100%;height:120px;object-fit:cover}
+.example__controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.example__controls button{min-height:40px}
+[data-role=diagnostics]{height:60px;overflow:auto}
+.comparison-surface{display:grid;grid-template-columns:1fr 1fr}
+.comparison-pane{position:relative;min-width:0;overflow:hidden}
+.comparison-pane .demo-viewport{position:absolute;inset:0}
+</style></head>
+<body><script type="module" src="/tests/support/mount.ts"></script></body></html>

@@ -1,0 +1,18 @@
+{
+  "common": {
+    "loop": true,
+    "keyboard": true,
+    "gestures": true,
+    "fullscreen": true,
+    "share": true,
+    "ariaLabel": "Photo gallery",
+    "interval": 5000
+  },
+  "reader": {
+    "navigation": true,
+    "zoom": true,
+    "progressBar": true,
+    "numericCountdown": true,
+    "information": true
+  }
+}
