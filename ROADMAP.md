@@ -17,4 +17,9 @@ Build the TypeScript packages locally and explore [Classic and four other UI pre
 
 ## Future exploration
 
+- **Custom gesture recognition** – Let developers define how Pixeleaf recognizes new gestures.
+- **Gesture mapping** – Assign built-in or custom actions to gestures.
+- **Gesture profiles** – Choose different gesture settings and actions for each UI preset.
+- **Configurable gesture physics** – Adjust sensitivity, momentum and resistance at the edges.
+
 Multi-resolution tiles, synchronized galleries, annotations and framework adapters are open questions. Feedback about concrete use cases will help prioritize them.
