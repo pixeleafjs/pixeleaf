@@ -110,6 +110,10 @@ See [current work and longer-term ideas](ROADMAP.md) and the [preview changelog]
 
 Read [Contributing](CONTRIBUTING.md) and the [coding standards](CODING-STANDARDS.md). Follow the [security policy](SECURITY.md) for sensitive reports.
 
+## Acknowledgements
+
+Special thanks to Dmytro Semenov, the author of [PhotoSwipe](https://photoswipe.com/), whose work has been a great source of inspiration for Pixeleaf.
+
 ## License
 
 [MIT](LICENSE).
